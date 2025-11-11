@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collaborative Canvas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Collaborative Canvas</h1>
+  
+  <div class="controls">
+    <label for="color-picker">Color:</label>
+    <input type="color" id="color-picker" value="#000000">
+    
+    <label for="stroke-width">Width:</label>
+    <input type="range" id="stroke-width" min="1" max="50" value="5">
+    
+    <button id="undo-btn">Undo</button>
+    <button id="redo-btn">Redo</button>
+  </div>
+
+  <div id="user-list"></div>
+
+  <canvas id="drawing-canvas"></canvas>
+
+  <div id="user-list"></div>
+
+  <div id="canvas-container">
+    <canvas id="drawing-canvas"></canvas>
+    <div id="cursor-overlay"></div> </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  
+  <script src="main.js" type="module"></script>
+</body>
+</html>
